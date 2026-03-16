@@ -1,0 +1,1 @@
+# Ekstraksi-Fitur-Global-dan-Local-Citra-Warna
